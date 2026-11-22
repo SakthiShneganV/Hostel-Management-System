@@ -23,7 +23,7 @@ A PHP and MySQL web application for managing hostel operations, including studen
 3. Update the database host, username, password, and database name in `includes/pdoconfig.php`.
 4. Place the project in your web server's document root and open it through the local server.
 
-The original archive includes repeated demo-credential note files; those notes are omitted from this repository. Change any default administrator credentials before using the application.
+The original archive includes repeated demo-credential note files and populated database records; those are omitted from this repository. The included SQL file contains the database structure only. Change any default administrator credentials before using the application.
 
 ## Project contents
 
@@ -32,4 +32,3 @@ The original archive includes repeated demo-credential note files; those notes a
 - `includes/` — shared PHP and database configuration
 - `DATABASE FILE/` — database schema and sample data
 - `assets/` and `dist/` — frontend styles, scripts, and images
-

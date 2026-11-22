@@ -1,0 +1,14 @@
+# Local configuration and generated files
+.env
+.env.*
+!.env.example
+*.log
+Thumbs.db
+.DS_Store
+node_modules/
+vendor/
+
+# Repeated demo login notes shipped in the original archive
+**/01 LOGIN DETAILS & PROJECT INFO.txt
+/login_details.txt
+*.map
